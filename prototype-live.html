@@ -36,6 +36,7 @@ body.bubble #above{display:block}body.device #above,body.placing #above{display:
 #stage{flex:1;min-height:0;position:relative}
 
 #public{display:none;margin:0;padding:3px 12px 5px;font-size:15px;color:var(--muted);text-align:center;border-top:1px solid var(--ink)}body.public #public{display:block}
+body.public #list,body.public #notes-on,body.public #view,body.public #more{display:none!important}   /* a visitor: Back, Pause, Next and Reset only. No scene list, Notes or Device */
 body.public.aside #public{position:absolute;left:12px;bottom:10px;width:240px;padding:4px 0 0;text-align:left}   /* beside a phone there is room at the bottom left, so the phone keeps its full height */
 #beside{position:absolute;display:none;top:50%;transform:translateY(-50%);width:250px;border-left:3px solid var(--copper);padding:6px 0 6px 18px;font-size:22px}
 #beside b{display:block;font-size:16px;font-weight:500;color:var(--copper)}#beside p{margin:0 0 14px}#beside p:last-child{margin:0}
@@ -232,6 +233,8 @@ const fine = (text, max) => !!text.trim() && letters(text) <= max;
 const asked = new URLSearchParams(location.search);
 const SPEED = Math.max(1, Number(asked.get('speed')) || 1);   // tests only: ?speed=30
 const STILL = matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* served from another computer (the hosted copy), not this laptop and not opened as a file. A visitor gets no presenter's controls */
+const PUBLIC = /^https?:$/.test(location.protocol) && !['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname);
 
 /* ---- state: kept for the visit, in this tab ---- */
 const KEY = 'varnholt-4';
@@ -247,7 +250,7 @@ const fresh = () => ({scene: ORDER[0], place: false, paused: false, said: false,
   steps: false, noAsk: TALK.ask.map(() => null), live: TALK.ask.map(() => null)});   // live: each question's state: null, 'wait', 'written', or {text} from the AI
 let S = fresh();
 try { const old = JSON.parse(sessionStorage.getItem(KEY)); if (old && Object.keys(fresh()).every(k => k in old) && ORDER.includes(old.scene)) { S = old; calledOff(); if (S.ai === 'wait') gaveUp(); } } catch (e) { /* start fresh */ }
-let device = asked.get('view') === 'device';
+let device = !PUBLIC && asked.get('view') === 'device';   // a visitor is never put in device view, so a link or reload with view=device can't hide the bar on a phone
 if (ORDER.includes(asked.get('scene')) && asked.get('scene') !== S.scene) { S.scene = asked.get('scene'); S.place = false; }
 function save() { try { sessionStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* state lasts until the page closes */ } }
 
@@ -750,8 +753,8 @@ function fitFilm() {   // film 1's last picture is the phone. At any laptop size
   if (!v) return;
   const st = $('stage').getBoundingClientRect(), ph = flow.devices.phone, k = Math.min((st.width - 10) / ph.width, (st.height - 10) / ph.height);
   const z = end && ph.height * k / end.phone[3];   // how much bigger than the film's own frame
-  const at = end && ph.font * k >= NARROW_TEXT && {left: st.left + (st.width - ph.width * k) / 2 - end.phone[0] * z, top: st.top + (st.height - ph.height * k) / 2 - end.phone[1] * z, width: end.frame[0] * z, height: end.frame[1] * z};
-  for (const x of ['left', 'top', 'width', 'height']) v.style[x] = at ? at[x] + 'px' : '';   // otherwise the whole film fits the window, as before
+  const at = end && ph.font * k >= NARROW_TEXT && !(PUBLIC && st.width < st.height) && {left: st.left + (st.width - ph.width * k) / 2 - end.phone[0] * z, top: st.top + (st.height - ph.height * k) / 2 - end.phone[1] * z, width: end.frame[0] * z, height: end.frame[1] * z};
+  for (const x of ['left', 'top', 'width', 'height']) v.style[x] = at ? at[x] + 'px' : '';   // otherwise the whole film fits the window, as before. A visitor's upright screen (a phone) always gets the whole film
   v.style.right = v.style.bottom = at ? 'auto' : '';
 }
 
@@ -954,11 +957,10 @@ document.addEventListener('keydown', e => {
   const k = e.key.toLowerCase();
   if (k === 'arrowright') goNext(); else if (k === 'arrowleft') goBack();
   else if (k === 'p' || (k === ' ' && el !== 'BUTTON')) pauseOrPlay();
-  else if (k === 'd') { device = !device; draw(); focusScene(); } else if (k === 'n') toggleNotes(); else return;
+  else if (k === 'd' && !PUBLIC) { device = !device; draw(); focusScene(); } else if (k === 'n' && !PUBLIC) toggleNotes(); else return;
   e.preventDefault();
 });
 
-const PUBLIC = /^https?:$/.test(location.protocol) && !['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname);
 $('public').textContent = W.public_note; document.body.classList.toggle('public', PUBLIC);
 function noteSide() { document.body.classList.toggle('aside', PUBLIC && look().device === 'phone' && innerWidth >= 900); }   /* otherwise a line under the stage */
 addEventListener('resize', () => { noteSide(); shrink(); fit(); fitFilm(); });
