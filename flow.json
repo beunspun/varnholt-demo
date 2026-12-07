@@ -908,20 +908,16 @@
    "at": {
     "town": "{town2}, Poland",
     "when": "Thursday, 9:00",
-    "who": "The shift manager, on a laptop"
+    "who": "The technician, on a phone"
    },
-   "device": "laptop",
+   "device": "phone",
    "moves": "decision",
-   "person": [
-    "Piotr Z.",
-    "Shift manager"
+   "beside": [
+    [
+     "Who",
+     "{name}"
+    ]
    ],
-   "menu": [
-    "Today",
-    "AI jobs",
-    "People"
-   ],
-   "menu_on": 1,
    "job": "One AI job: filing repair records",
    "now": "Now",
    "counts": {
@@ -955,15 +951,15 @@
    "not_yet": "Not yet",
    "ends": {
     "yes": [
-     "The shift manager said yes.",
+     "The technician said yes.",
      "From now on it files repair records itself, then tells you. You can undo any of them."
     ],
     "not_yet": [
-     "The shift manager said not yet.",
+     "The technician said not yet.",
      "It still asks each time before it files a record."
     ],
     "back": [
-     "The shift manager took it back.",
+     "The technician took it back.",
      "It asks each time again before it files a record."
     ]
    },
