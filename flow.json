@@ -243,6 +243,7 @@
   "notes_head": "Notes for the audience",
   "demo_note": "Nobody saved a fix in the talk, so this is the fix prepared for this demo.",
   "public_note": "This is a live demo. What you type is sent to Anthropic, through its API.",
+  "public_start": "Press Next. At Monday 9:30, tap Type instead to try the AI.",
   "product": "{company} Maintenance"
  },
  "scenes": {
