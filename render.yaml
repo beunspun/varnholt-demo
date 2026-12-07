@@ -1,0 +1,24 @@
+# One Render web service with a 1 GB disk (Hosting plan, section 1). Field names are from memory: check them
+# against Render's Blueprint docs before it goes live. The key is never written here: Render asks for it (sync: false).
+services:
+  - type: web
+    name: varnholt-typed-talk-demo
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -B live/public.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.9.6
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: LIVE
+        value: "on"
+      - key: DATA_DIR
+        value: /var/data
+      - key: PROXY_HOPS
+        value: "1"
+    disk:
+      name: spend-log
+      mountPath: /var/data
+      sizeGB: 1

@@ -1,0 +1,1316 @@
+{
+ "settings": {
+  "play": "all",
+  "handover": 2,
+  "money": "off",
+  "steps": "off",
+  "live": "off",
+  "same_fix": "on"
+ },
+ "live": {
+  "url": "/ask",
+  "seconds": 6,
+  "questions": 1,
+  "card_url": "/card",
+  "card_seconds": 9
+ },
+ "limits": {
+  "line": 120,
+  "symptom": 150,
+  "first_check": 80,
+  "fix": 90,
+  "draft": 120,
+  "typed": 100,
+  "record": 170
+ },
+ "company": "Varnholt",
+ "order": [
+  "0",
+  "1",
+  "J",
+  "F1",
+  "2",
+  "F1b",
+  "A",
+  "P",
+  "F2",
+  "4",
+  "5",
+  "F3",
+  "C",
+  "T",
+  "6",
+  "7",
+  "8"
+ ],
+ "look": {
+  "font": "Seravek,Gill Sans Nova,Nunito Sans,Calibri,sans-serif",
+  "ink": "#1b2733",
+  "paper": "#f6f8f9",
+  "copper": "#a9591a",
+  "shade": "#e6ebee",
+  "shade2": "#d3dbe0",
+  "muted": "#4a5866",
+  "muted-dark": "#b8c3cc",
+  "copper-dark": "#e3a06a",
+  "mark": "#e6ebee",
+  "mark-line": "#a9591a",
+  "alarm": "#b3261e",
+  "alarm-ink": "#f6f8f9",
+  "suggest": "#eef1f4",
+  "suggest-ink": "#1b2733",
+  "suggest-line": "#c3ccd5",
+  "ask": "#fbefe5",
+  "ask-ink": "#8a4512",
+  "ask-line": "#ebc7a8",
+  "auto": "#e8eef5",
+  "auto-ink": "#17365a",
+  "auto-line": "#b9c9da",
+  "app-font": "Nunito Sans,Segoe UI,sans-serif",
+  "navy": "#17365a",
+  "navy-dark": "#10283f",
+  "on-navy": "#ffffff",
+  "on-navy-soft": "#d5dfea",
+  "page": "#f4f5f7",
+  "card": "#ffffff",
+  "line": "#dde2e8",
+  "btn-line": "#8a96a3",
+  "chosen": "#e8eef5",
+  "soft": "#5b6773",
+  "good": "#1f7a4a",
+  "good-dot": "#2f8a57",
+  "warn-bg": "#fdf6ee",
+  "scene-font": "Helvetica Neue,Helvetica,Arial,sans-serif",
+  "scene-page": "#dfe5eb",
+  "scene-bg": "#17365a",
+  "scene-ink": "#ffffff",
+  "scene-soft": "#c9d6e4",
+  "scene-accent": "#b4632d",
+  "scene-frame": "#22303e",
+  "scene-shadow": "rgba(16,32,52,.22)",
+  "scene-mark": "#fff4c7",
+  "scene-mark-line": "#c99a06",
+  "scene-line": "#c5cdd4",
+  "scene-screen": "#f6f8fa"
+ },
+ "devices": {
+  "board": {
+   "width": 1600,
+   "height": 880,
+   "font": 34,
+   "least": 20
+  },
+  "wall": {
+   "width": 1840,
+   "height": 880,
+   "font": 34,
+   "least": 24
+  },
+  "phone": {
+   "width": 620,
+   "height": 1000,
+   "font": 30,
+   "least": 16.2
+  },
+  "laptop": {
+   "width": 1520,
+   "height": 890,
+   "font": 30,
+   "least": 19.5
+  },
+  "desktop": {
+   "width": 1600,
+   "height": 900,
+   "font": 30,
+   "least": 19.5
+  }
+ },
+ "sounds": {
+  "huddle": "dieter-huddle.wav",
+  "line1": "dieter-line1.wav",
+  "line2": "dieter-line2.wav",
+  "line1_edited": "dieter-line1-edited.wav",
+  "line1_edited_words": "The new seal was fine. The door bolts were slack.",
+  "fix": "kasia-fix.wav",
+  "ask": {
+   "why": "kasia-ask-why.wav",
+   "who": "kasia-ask-who.wav",
+   "safe": "kasia-ask-safe.wav",
+   "manual": "kasia-ask-manual.wav"
+  }
+ },
+ "seconds": {
+  "0": 12,
+  "1": 12,
+  "J": 20,
+  "F1": 6.5,
+  "2": 60,
+  "F1b": 6,
+  "A": 15,
+  "P": 15,
+  "F2": 5,
+  "4": 20,
+  "5": 25,
+  "F3": 7,
+  "C": 20,
+  "T": 15,
+  "3": 6,
+  "6": 30,
+  "7": 20,
+  "8": 15
+ },
+ "pace": {
+  "place": 3,
+  "result": 6,
+  "no_choice": 10,
+  "most": 20,
+  "saved": 8,
+  "still": 4,
+  "next_wait": 1,
+  "line": 1.2,
+  "seconds_per_word": 0.33,
+  "note": 3
+ },
+ "repair_waits": [
+  "1",
+  "J",
+  "2",
+  "A",
+  "T",
+  "7"
+ ],
+ "words": {
+  "ai_says": "AI assistant:",
+  "scripted": "Scripted",
+  "written": "Written for this demo",
+  "letters": "{n} of {max} letters",
+  "too_long": "Too long: {n} of {max} letters. Please shorten it.",
+  "typed_tag": "Typed",
+  "live": "Live",
+  "thinking": "Thinking…",
+  "suggest": "Suggest",
+  "ask": "Ask first",
+  "auto": "Automated",
+  "levels": {
+   "suggest": "It tells you. You do it.",
+   "ask": "It gets it ready and asks. You say yes. It does it.",
+   "auto": "It does it, then tells you. You can undo it."
+  },
+  "steps_link": "What the AI did",
+  "steps_none": "Nothing yet. It waits for the technician.",
+  "steps_from": "From: {answer}",
+  "steps_cant": "What it can’t do",
+  "oneway": "Data comes out of the machines. Nothing goes back in.",
+  "use_written": "Use the fix written for this demo",
+  "no_card": "No fix was saved, so there is only the manual’s check.",
+  "held": "The fix waits for an engineer to check it.",
+  "to_engineer": "Go to the engineer’s check",
+  "manual_check": "Check the door seal first",
+  "manual_source": "From the manual",
+  "your_version": "This is your version of the fix.",
+  "edited_card": "A person changed the words of this fix.",
+  "ai_card": "Written by the AI from what the technician typed.",
+  "grade_new": "From the technician who fixed it. Not yet checked by an engineer.",
+  "grade_checked": "From the technician who fixed it. Checked by an engineer.",
+  "grade_demo_new": "Not yet checked by an engineer.",
+  "grade_demo_checked": "Checked by an engineer.",
+  "yes": "Yes",
+  "change": "Change",
+  "not_now": "Not now",
+  "undo": "Undo",
+  "ask_button": "Ask about this check",
+  "close": "Close",
+  "symptom": "What went wrong",
+  "first_check": "Check first",
+  "fix": "What fixed it",
+  "talk": "Press to talk",
+  "read_aloud": "Read aloud (simulated).",
+  "plain": "In plain words",
+  "pause": "Pause",
+  "play": "Play",
+  "paused": "Paused",
+  "paused_how": "Paused. Press Space to carry on.",
+  "play_film": "Play the film",
+  "back": "Back",
+  "next": "Next",
+  "device": "Device (D)",
+  "reset": "Reset",
+  "more": "More",
+  "someone": "A technician",
+  "notes": "Notes (N)",
+  "added_label": "Added from the job record",
+  "eng_tag": "Added by {engineer}, the engineer",
+  "notes_head": "Notes for the audience",
+  "demo_note": "Nobody saved a fix in the talk, so this is the fix prepared for this demo.",
+  "public_note": "This is a live demo. What you type is sent to Anthropic, through its API.",
+  "product": "{company} Maintenance"
+ },
+ "scenes": {
+  "0": {
+   "name": "Open",
+   "device": "board",
+   "kind": "title",
+   "moves": "next",
+   "head": "One fix, two plants",
+   "lines": [
+    "This oven dries the large transformers that grids need.",
+    "If the oven stops, the line behind it stops too.",
+    "This is how it would run at these plants."
+   ],
+   "start": "Press Next to start.",
+   "top": "{company}",
+   "small": "Invented client, people, jobs and counts"
+  },
+  "1": {
+   "name": "Huddle",
+   "label": "scripted",
+   "at": {
+    "town": "{town1}, Germany",
+    "when": "Monday, 6:00",
+    "who": "The crew, at the wall board"
+   },
+   "device": "wall",
+   "moves": "timer",
+   "says": "I’ve marked what your shift needs to know.",
+   "night_head": "Last night",
+   "night": [
+    {
+     "name": "Oven 2",
+     "text": "Leaked again. New door seal fitted at 3:40, as the manual says.",
+     "mark": true
+    },
+    {
+     "name": "Coil winder",
+     "text": "Ran all night.",
+     "mark": false
+    },
+    {
+     "name": "Pump oil",
+     "text": "Not changed. No time.",
+     "mark": false
+    }
+   ],
+   "plants_head": "From other plants",
+   "plants": [
+    {
+     "name": "{town2}",
+     "text": "Their coil winder is back after a brake change.",
+     "mark": false
+    },
+    {
+     "name": "Lyon",
+     "text": "Short of pump filters until Wednesday.",
+     "mark": false
+    }
+   ],
+   "jobs_head": "Jobs today",
+   "who_head": "Who",
+   "nobody": "Nobody yet",
+   "jobs": [
+    {
+     "name": "Oven 2",
+     "text": "Watch the first run with the new seal.",
+     "who": "",
+     "mark": true
+    },
+    {
+     "name": "Coil winder",
+     "text": "Planned check.",
+     "who": "Jonas W.",
+     "mark": false
+    },
+    {
+     "name": "Pump",
+     "text": "Change the oil.",
+     "who": "Anna B.",
+     "mark": false
+    }
+   ],
+   "stock_head": "Stock",
+   "stock_note": "The plant’s stores close at 12",
+   "stock": [
+    {
+     "name": "Door seals",
+     "text": "1 left, 2 more due",
+     "mark": false
+    },
+    {
+     "name": "Pump filters",
+     "text": "2 left",
+     "mark": false
+    }
+   ],
+   "reminder_job": 2,
+   "reminder_mark": true,
+   "bubble_who": "One of the crew, aloud:",
+   "bubble": "“Oh, if we’re doing the pump oil, remember to pick up the filter too. The plant’s stores close at 12.”",
+   "reminder_after": 3,
+   "reminder": "Note from the huddle: pick up the filter too. The plant’s stores close at 12.",
+   "reminder_by": "Said by one of the crew. Added to this job by the shift manager."
+  },
+  "J": {
+   "name": "Job",
+   "hint": "Choose who goes",
+   "hint_chosen": "The job goes to their phone",
+   "hint_go": "Press On my way",
+   "label": "scripted",
+   "at": {
+    "town": "{town1}, Germany",
+    "when": "Monday, 6:15",
+    "who": "The shift manager, at the same board"
+   },
+   "device": "wall",
+   "moves": "decision",
+   "job": 0,
+   "seconds": {
+    "chosen": 3.5
+   },
+   "says": "This needs a mechanical technician.",
+   "ask": "Who goes to oven 2?",
+   "people_head": "Qualified and free, A to Z",
+   "people": [
+    "Dieter H.",
+    "Lena K.",
+    "Tomasz R."
+   ],
+   "free_note": "Not ranked. The board lists the names, not the AI.",
+   "chosen_by": "Chosen by the shift manager",
+   "going": "Going: {worker}",
+   "going_on": "phone",
+   "phone": {
+    "device": "phone",
+    "where": "Monday, 6:15 · {town1}, Germany · The technician, on a phone",
+    "head": "Your job",
+    "job": "Oven 2. Watch the first run with the new seal.",
+    "parts": [
+     [
+      "Why",
+      "It leaked again in the night."
+     ],
+     [
+      "Good to know",
+      "The door seal was changed at 3:40."
+     ]
+    ],
+    "go": "On my way",
+    "beside": [
+     [
+      "Who",
+      "{worker}"
+     ],
+     [
+      "Chosen by",
+      "The shift manager, 6:15"
+     ]
+    ]
+   }
+  },
+  "F1": {
+   "name": "Film: into the phone",
+   "kind": "film",
+   "device": "board",
+   "moves": "timer",
+   "film": "1-into-the-phone.mp4",
+   "ends_on_phone": {
+    "frame": [
+     1280,
+     720
+    ],
+    "phone": [
+     434.8,
+     53,
+     410.4,
+     662
+    ]
+   }
+  },
+  "F1b": {
+   "name": "Film: saved, then checked",
+   "kind": "film",
+   "device": "board",
+   "moves": "timer",
+   "film": "1b-saved-then-checked.mp4",
+   "only": "saved"
+  },
+  "2": {
+   "name": "Talk",
+   "hint": "Save the fix, or Not now",
+   "hint_fill": "Fill in the empty part, or Not now",
+   "hint_long": "Shorten the long part, or Not now",
+   "hint_talk": "Press to talk, or Type instead",
+   "hint_talking": "Talk, then Done talking",
+   "hint_more": "Type your answer, or Done talking",
+   "hint_done": "Press Done talking",
+   "hint_typing": "Type, then {button}",
+   "hint_making": "Wait for the fix, or Not now",
+   "hint_edit": "Change it, then Keep these words",
+   "hint_said": "Close, to go back to the fix",
+   "label": "written",
+   "at": {
+    "town": "{town1}, Germany",
+    "when": "Monday, 9:30",
+    "who": "The technician, on a phone"
+   },
+   "device": "phone",
+   "moves": "decision",
+   "beside": [
+    [
+     "Who",
+     "{worker}"
+    ],
+    [
+     "Machine",
+     "Oven 2, a drying oven"
+    ],
+    [
+     "Now",
+     "The repair is done. The leak has stopped."
+    ]
+   ],
+   "ask": [
+    "When were they loose?"
+   ],
+   "say": [
+    "The new seal was fine. The door bolts were loose.",
+    "Loose only once it was hot. I retightened them after heat-up and it passed the leak test. Check them after heat-up."
+   ],
+   "prefill": [
+    "The new seal was fine. The door bolts were loose.",
+    "Loose only once it was hot. I retightened them after heat-up and it passed the leak test. Check them after heat-up."
+   ],
+   "first": "Oven 2’s leak alarm came back at 8:00. What was it?",
+   "card": {
+    "symptom": "Leak alarm after a new door seal. The seal was fine. The door bolts were loose once the oven was hot.",
+    "first_check": "Check the door bolts after heat-up, before replacing the seal.",
+    "fix": "Retightened the door bolts after heat-up. The leak test passed."
+   },
+   "typed": "Simulated. In the plant this is spoken.",
+   "typed_ask": [
+    "How did you find the cause?"
+   ],
+   "type_next": "Type your answer",
+   "type_add": "Say this",
+   "card_making": "Writing the fix from your words…",
+   "card_made": "Written by the AI from what you typed. You can change it.",
+   "ask_failed": "The AI didn’t answer, so this is a prepared question.",
+   "ask_unused": "The AI’s answer couldn’t be used, so this is a prepared question.",
+   "card_failed": "The AI didn’t answer, so this is the fix written for this demo. Your words are in “What I said”.",
+   "card_unused": "The AI’s answer couldn’t be used, so this is the fix written for this demo. Your words are in “What I said”.",
+   "card_refused": "The AI said it can’t write a fix from those words, so this is the fix written for this demo. Your words are in “What I said”.",
+   "type": "Type instead",
+   "type_label": "What the technician says",
+   "done": "Done talking",
+   "cancel": "Cancel",
+   "said": "What I said",
+   "you": "Technician",
+   "ai": "AI assistant",
+   "card_changed": "Your words are kept in “What I said”. The fix shown is the one written for this demo.",
+   "card_head": "Here is the fix",
+   "card_ask": "Can I save it for you?",
+   "save": "Yes, save the fix",
+   "fill": "Each part needs some words, within its limit.",
+   "saved_head": "Fix saved",
+   "saved_head_demo": "Fix added",
+   "saved_note": "Other plants will not see it until an engineer has checked it.",
+   "keep_edits": "Keep these words",
+   "steps": [
+    {
+     "id": "heard",
+     "text": "Heard the technician.",
+     "source": "the talk",
+     "badge": "scripted"
+    },
+    {
+     "id": "asked",
+     "text": "Asked: “{answer}”",
+     "source": "the talk",
+     "badge": "scripted"
+    },
+    {
+     "id": "card",
+     "text": "Wrote the fix.",
+     "source": "the talk",
+     "badge": "scripted"
+    },
+    {
+     "id": "changed",
+     "text": "Used the person’s changes to the fix.",
+     "source": "the person’s edit",
+     "badge": "scripted"
+    },
+    {
+     "id": "stop",
+     "text": "Stopped, and asked before saving.",
+     "source": "the question on a phone",
+     "badge": "scripted"
+    }
+   ],
+   "none_head": "No fix saved",
+   "none_note": "The job is closed the usual way. Nothing from the talk is kept.",
+   "resume": "Go back to the talk"
+  },
+  "A": {
+   "name": "Engineer",
+   "hint": "Share it, or Not now",
+   "label": "scripted",
+   "at": {
+    "town": "{town1}, Germany",
+    "when": "Tuesday, 10:00",
+    "who": "A maintenance engineer, at a desktop computer"
+   },
+   "device": "desktop",
+   "moves": "decision",
+   "person": [
+    "Petra S.",
+    "Maintenance engineer"
+   ],
+   "menu": [
+    "Fixes",
+    "Records",
+    "Plant"
+   ],
+   "menu_on": 0,
+   "head": "Can I share this fix with every plant that has this oven?",
+   "card_head": "The fix, oven 2",
+   "checks_head": "For the engineer to check",
+   "checks": [
+    [
+     "Does it match the job record?",
+     "Seal changed 3:40. Alarm 8:00. Leak test passed."
+    ],
+    [
+     "Is it safe to do?",
+     "Petra S., the engineer: Yes, if the site’s rules for hot surfaces are followed. If the bolts are tight, check the seal next, as the manual says.",
+     "The words of the fix have changed. The engineer must check them first."
+    ],
+    [
+     "Who else has this oven?",
+     "Nine plants have it. One is {town2}, Poland."
+    ]
+   ],
+   "checks_ai": [
+    "The AI can’t say. The engineer must check the job record.",
+    "The AI wrote these words. The engineer must check them first."
+   ],
+   "checks_ai_changed": [
+    "The AI can’t say. The engineer must check the job record.",
+    "The words of the fix have changed. The engineer must check them first."
+   ],
+   "checks_eng": [
+    "The job record says the door bolts were retightened after heat-up. The fix doesn’t mention the bolts.",
+    "The AI wrote these words. The engineer must check them first."
+   ],
+   "checks_eng_added": [
+    "The job record says the door bolts were retightened after heat-up. The engineer added the bolt check.",
+    "The AI wrote these words. The engineer must check them first."
+   ],
+   "plan_head": "Lasting fix",
+   "plan": "Root cause to confirm: why the bolts lose grip once hot.",
+   "add": "Add the bolt check",
+   "hint_add": "Add the bolt check, or Not now",
+   "check": "Checked. Share it",
+   "checked": "Checked and shared by the engineer.",
+   "checked_note": "Every plant with this oven can now see it.",
+   "not_now": "Not now. The fix waits for an engineer."
+  },
+  "P": {
+   "name": "Stores",
+   "label": "scripted",
+   "hint": "Yes, or Not yet",
+   "hint_order": "Order it, or Not now",
+   "at": {
+    "town": "{town1}, Germany",
+    "when": "Tuesday, 11:00",
+    "who": "The stores keeper, on a laptop"
+   },
+   "device": "laptop",
+   "moves": "decision",
+   "person": [
+    "Jana F.",
+    "Stores keeper"
+   ],
+   "menu": [
+    "Stock",
+    "AI jobs",
+    "Orders"
+   ],
+   "menu_on": 1,
+   "job": "One AI job: reordering spare parts",
+   "now": "Now",
+   "stock_head": "Pump filters",
+   "stock": "1 left",
+   "used": "Monday’s pump oil change used one.",
+   "suggests": "One pump filter left. Your rule is two. Order one.",
+   "counts": {
+    "total": 20,
+    "right": 19,
+    "target": 18
+   },
+   "count_head": "Suggestions this year",
+   "count": "{right} right out of {total}",
+   "target": "Target: {target}, set by you before counting began.",
+   "sent": "You typed up and sent every order yourself.",
+   "question_head": "The target is met. The AI asks:",
+   "question": "Can I get the order ready each time, and ask you before I send it?",
+   "decides": "You decide. You are closest to this task.",
+   "yes": "Yes",
+   "not_yet": "Not yet",
+   "ends": {
+    "yes": "You said yes. It gets each order ready, then asks you.",
+    "not_yet": "You said not yet. It still only suggests.",
+    "back": "You took it back. It only suggests again."
+   },
+   "back": "Take it back",
+   "again": "Change",
+   "order_says": "I’ve got the order ready: 1 pump filter. Can I send it?",
+   "order_yes": "Yes, order it",
+   "order_no": "Not now",
+   "ordered": "Ordered, on your yes.",
+   "not_ordered": "Not now. Nothing is ordered.",
+   "log_head": "Who said yes, and when",
+   "log": {
+    "yes": "Ask first, yes from the stores keeper, Tuesday, 11:00.",
+    "back": "Back to Suggest, by the stores keeper, Tuesday, 11:00."
+   }
+  },
+  "F2": {
+   "name": "Film: Germany to Poland",
+   "kind": "film",
+   "device": "board",
+   "moves": "timer",
+   "film": "2-germany-to-poland.mp4",
+   "only": "shared"
+  },
+  "4": {
+   "name": "Alert",
+   "hint": "Choose who goes",
+   "label": "scripted",
+   "at": {
+    "town": "{town2}, Poland",
+    "when": "Thursday, 7:00",
+    "who": "The shift manager, at the wall board"
+   },
+   "device": "wall",
+   "moves": "decision",
+   "says": "This needs a mechanical technician.",
+   "alarm_head": "Alarm",
+   "alarm": "Leak alarm, oven 2",
+   "wait": "This takes priority.",
+   "known_head": "Oven 2 at this plant",
+   "known": [
+    {
+     "name": "Last two leaks",
+     "text": "Door seal changed both times, six weeks apart.",
+     "mark": true
+    },
+    {
+     "name": "Last repair",
+     "text": "Ewa N. You can ask them.",
+     "mark": false
+    }
+   ],
+   "job": "Oven 2",
+   "job_text": "Find and fix the leak.",
+   "ask": "Who goes to oven 2?",
+   "free_head": "Qualified and free, A to Z",
+   "free_note": "Not ranked. The board lists the names, not the AI."
+  },
+  "5": {
+   "name": "Answer",
+   "hint": "Choose a check",
+   "hint_ask": "Close, then choose a check",
+   "label": "scripted",
+   "at": {
+    "town": "{town2}, Poland",
+    "when": "Thursday, 7:20",
+    "who": "The technician, on a phone"
+   },
+   "device": "phone",
+   "moves": "decision",
+   "beside": [
+    [
+     "Who",
+     "{name}"
+    ],
+    [
+     "Machine",
+     "Oven 2, the same type as in Germany"
+    ],
+    [
+     "Now",
+     "Leak alarm. This takes priority."
+    ],
+    [
+     "The rule",
+     "Only people touch the machines. Data comes out. Nothing goes back in."
+    ]
+   ],
+   "without": "The manual says",
+   "with": "The fix says",
+   "says": "Check the door bolts after heat-up, before replacing the seal",
+   "reason": "In Germany the new seal was fine. The bolts were loose once the oven was hot.",
+   "from": "The fix comes from Germany, Monday.",
+   "hot": "Hot surfaces. Follow your site’s safety rules.",
+   "decide": "You decide.",
+   "do": "I’ll check the bolts",
+   "do_edited": "I’ll do what the fix says",
+   "do_manual": "I’ll check the seal",
+   "chose": {
+    "card": "You chose the check from the fix.",
+    "manual": "You chose the manual’s check."
+   },
+   "ask_head": "Ask about this check",
+   "ask_note": "Simulated. Press to talk, or tap a question.",
+   "manual_plain": "The manual says the door seal is probably worn or damaged. Check it for cuts and flat spots. If it’s damaged, replace it and test for leaks.",
+   "manual_code": "DVO-160 §4.1",
+   "manual_words": "The full manual words",
+   "asks": [
+    {
+     "id": "why",
+     "card": true,
+     "q": "Why bolts first?",
+     "a": "In Germany the new seal was fine. The door bolts were loose once the oven was hot."
+    },
+    {
+     "id": "who",
+     "card": true,
+     "q": "Who found it?",
+     "a": "A technician at {town1}, on oven 2. Fixes carry no names."
+    },
+    {
+     "id": "safe",
+     "q": "Is it safe?",
+     "a": "I can’t tell you a job is safe. Follow your site’s safety rules. You decide."
+    },
+    {
+     "id": "manual",
+     "q": "What does the manual say?",
+     "a": "{manual}"
+    }
+   ],
+   "steps": [
+    {
+     "id": "manual",
+     "text": "Looked up the manual.",
+     "source": "DVO-160 §4.1",
+     "badge": "scripted"
+    },
+    {
+     "id": "found",
+     "text": "Found the fix.",
+     "source": "{town1}. {grade}",
+     "source_demo": "{grade}",
+     "badge": "scripted"
+    },
+    {
+     "id": "compared",
+     "text": "Compared the two first checks.",
+     "source": "the manual: {answer}. The fix: {check}",
+     "badge": "scripted"
+    },
+    {
+     "id": "suggested",
+     "text": "Suggested the check from the fix.",
+     "source": "the fix",
+     "badge": "scripted"
+    },
+    {
+     "id": "only_manual",
+     "text": "Showed the manual’s check.",
+     "source": "the manual",
+     "badge": "scripted"
+    },
+    {
+     "id": "stop",
+     "text": "Stopped. The person decides.",
+     "source": "the buttons on a phone",
+     "badge": "scripted"
+    }
+   ],
+   "why_q_edited": "Why this check first?",
+   "why_demo": "The fix says the seal was fine, and the door bolts were loose once the oven was hot.",
+   "who_demo": "Nobody saved it. It was prepared for this demo.",
+   "why_engineer": "The engineer added this check. The job record says the door bolts were retightened after heat-up.",
+   "why_typed": "The technician typed their own words, so I can’t say why this check comes first.",
+   "why_ai": "The technician typed about this: {symptom}. I can’t say more than that.",
+   "why_edited": "A person changed the words of this fix, so I can’t say why this check comes first."
+  },
+  "F3": {
+   "name": "Film: the repair",
+   "kind": "film",
+   "device": "board",
+   "moves": "timer",
+   "film": "3-the-repair.mp4",
+   "only": "card"
+  },
+  "C": {
+   "name": "Fix",
+   "hint": "Say, tap or type what you did",
+   "hint_file": "File it, or Not now",
+   "label": "scripted",
+   "at": {
+    "town": "{town2}, Poland",
+    "when": "Thursday, 8:30",
+    "who": "The technician, on a phone"
+   },
+   "device": "phone",
+   "moves": "decision",
+   "beside": [
+    [
+     "Who",
+     "{name}"
+    ],
+    [
+     "Machine",
+     "Oven 2"
+    ]
+   ],
+   "what": "What did you do?",
+   "talk_note": "Simulated. In the plant this is spoken.",
+   "tap_head": "Or tap a usual answer",
+   "type_head": "Or type it",
+   "type_label": "What you did",
+   "type_done": "Use these words",
+   "way_head": "My usual way:",
+   "ways": {
+    "talk": "Talk",
+    "tap": "Tap",
+    "type": "Type"
+   },
+   "did": {
+    "bolts": "I retightened the bolts after heat-up",
+    "card": "I did what the fix says",
+    "seal": "I changed the door seal",
+    "help": "The seal was fine. I asked for help"
+   },
+   "you_said": "You said",
+   "you_tapped": "You tapped",
+   "you_typed": "You typed",
+   "record": {
+    "bolts": "Door bolts retightened after heat-up. The leak test passed.",
+    "card": "Did what the fix says. Result not known yet.",
+    "seal": "Door seal changed.",
+    "help": "Not the seal. Cause not found yet. Help asked for."
+   },
+   "record_ai": "Did what the fix says: “{check}”. Result not known yet.",
+   "record_ai_fix": "Germany’s fix: “{fix}”.",
+   "says": "I’ve filled in the record. Can I file it for you?",
+   "record_head": "Repair record, oven 2",
+   "file": "Yes, file it",
+   "filed": "Record filed, on your yes.",
+   "not_filed": "Not filed. It waits for a yes.",
+   "filed_by": "Filed by: the technician, on their phone."
+  },
+  "T": {
+   "name": "Trust",
+   "hint": "Yes, or Not yet",
+   "label": "scripted",
+   "at": {
+    "town": "{town2}, Poland",
+    "when": "Thursday, 9:00",
+    "who": "The shift manager, on a laptop"
+   },
+   "device": "laptop",
+   "moves": "decision",
+   "person": [
+    "Piotr Z.",
+    "Shift manager"
+   ],
+   "menu": [
+    "Today",
+    "AI jobs",
+    "People"
+   ],
+   "menu_on": 1,
+   "job": "One AI job: filing repair records",
+   "now": "Now",
+   "counts": {
+    "suggest": {
+     "total": 20,
+     "target": 18,
+     "wrong_at": [
+      8,
+      15
+     ]
+    },
+    "ask": {
+     "total": 60,
+     "target": 57,
+     "wrong_at": [
+      17,
+      41
+     ]
+    }
+   },
+   "history_head": "Earlier this year",
+   "history": "Suggest to Ask first: {right} right out of {total}.",
+   "since_head": "Since then, up to yesterday, asking each time",
+   "count": "{right} right out of {total}",
+   "target": "Target: {target}, agreed before counting began.",
+   "key_wrong": "A person corrected it",
+   "question_head": "The target is met. The AI asks:",
+   "question": "Can I do this one by myself?",
+   "this_one": "This one: filing the repair record. Nothing else.",
+   "yes": "Yes",
+   "not_yet": "Not yet",
+   "ends": {
+    "yes": [
+     "The shift manager said yes.",
+     "From now on it files repair records itself, then tells you. You can undo any of them."
+    ],
+    "not_yet": [
+     "The shift manager said not yet.",
+     "It still asks each time before it files a record."
+    ],
+    "back": [
+     "The shift manager took it back.",
+     "It asks each time again before it files a record."
+    ]
+   },
+   "back": "Take it back",
+   "again": "Change"
+  },
+  "3": {
+   "name": "Record",
+   "hint": "File it",
+   "label": "scripted",
+   "at": {
+    "town": "{town2}, Poland",
+    "when": "Thursday, 11:00",
+    "who": "The technician, on a phone"
+   },
+   "device": "phone",
+   "moves": "timer",
+   "beside": [
+    [
+     "Machine",
+     "Oven 4, a drying oven"
+    ],
+    [
+     "Where",
+     "{town2}, Poland"
+    ],
+    [
+     "Now",
+     "The planned check is done."
+    ]
+   ],
+   "filed": "Record filed",
+   "undone": "Record taken back. Nothing is filed.",
+   "says": "I’ve filed the record. Tell me if anything’s wrong.",
+   "says_ask": "I’ve filled in the record. Can I file it for you?",
+   "file": "Yes, file it",
+   "filed_ask": "Filed, on your yes.",
+   "again": "File it again",
+   "record_head": "The record",
+   "filed_by": "Filed by: the technician, on their phone.",
+   "filed_by_ai": "Filed by: the AI, for the technician. They can undo it.",
+   "record": [
+    "Oven 4, {town2}",
+    "Planned check",
+    "No fault found"
+   ]
+  },
+  "6": {
+   "name": "Handover",
+   "hint": "Answer: is anything locked off?",
+   "hint_agree": "Agree, or That’s not right",
+   "hint_confirm": "Both confirm, then Yes, send",
+   "hint_edit": "Keep these words",
+   "label": "scripted",
+   "at": {
+    "town": "{town2}, Poland",
+    "when": "Thursday, 14:00",
+    "who": "Both shifts, at the wall board"
+   },
+   "device": "wall",
+   "moves": "decision",
+   "says": "I’ve written the handover. Can I send it for you?",
+   "jobs_head": "Today’s jobs",
+   "record_col": "Record",
+   "oven": {
+    "name": "Oven 2",
+    "none": "Leak alarm. No repair recorded yet."
+   },
+   "later": {
+    "name": "Oven 4",
+    "text": "Planned check. No fault found."
+   },
+   "jobs": [
+    {
+     "name": "Filling line",
+     "text": "Slow valve. Not fixed yet.",
+     "record": "open",
+     "mark": true
+    },
+    {
+     "name": "Coil winder",
+     "text": "New brake checked.",
+     "record": "filed",
+     "mark": false
+    },
+    {
+     "name": "Core cutter",
+     "text": "Blade changed.",
+     "record": "filed",
+     "mark": false
+    },
+    {
+     "name": "Oven 1 pump",
+     "text": "Oil changed.",
+     "record": "filed",
+     "mark": false
+    },
+    {
+     "name": "Test bay",
+     "text": "Cable replaced.",
+     "record": "filed",
+     "mark": false
+    },
+    {
+     "name": "Crane 3",
+     "text": "Light fixed.",
+     "record": "filed",
+     "mark": false
+    }
+   ],
+   "records": {
+    "filed": "Filed",
+    "waiting": "Waiting for a yes",
+    "none": "No record",
+    "notyet": "Not filed yet",
+    "open": "Job still open",
+    "byai": "Filed by the AI",
+    "back": "Taken back"
+   },
+   "refile": "File it again",
+   "edited": "Changed by the shift manager",
+   "stale": "The job record has changed since this was written.",
+   "fresh": "Use the new words",
+   "lock": "Is anything locked off now?",
+   "lock_note": "Locked off: made safe so nobody can start it. Both shifts confirm.",
+   "lock_yes": "Yes, {open}",
+   "lock_no": "No, nothing is",
+   "lock_said": {
+    "yes": "Locked off: {open}",
+    "no": "Nothing is locked off"
+   },
+   "open_one": "the filling line",
+   "open_two": "oven 2 and the filling line",
+   "off": "Shift going off",
+   "on": "Shift coming on",
+   "agree_yes": "I agree. Locked off: {open}. Send it",
+   "agree_no": "I agree. Nothing is locked off. Send it",
+   "disagree": "That’s not right",
+   "tick1": "Shift going off: confirmed",
+   "tick2": "Shift coming on: confirmed",
+   "level_job": "Sending the handover:",
+   "says_sent": "I’ve sent the handover.",
+   "send": "Yes, send",
+   "send_wait_answer": "answer first",
+   "send_wait_both": "both confirm first",
+   "send_wait": "Not sent yet. The next shift must agree.",
+   "sent": "Sent. Both shifts confirmed.",
+   "change_words": "Change the job note",
+   "draft_label": "Oven 2, for the next shift",
+   "done_edit": "Keep these words"
+  },
+  "7": {
+   "name": "Plant",
+   "hint": "Yes, every time, or Not now",
+   "hint_ask": "Close, then choose",
+   "label": "scripted",
+   "at": {
+    "town": "{town2}, Poland",
+    "when": "Friday, 9:00",
+    "who": "The plant manager, on a laptop"
+   },
+   "device": "laptop",
+   "moves": "decision",
+   "person": [
+    "Ewelina B.",
+    "Plant manager"
+   ],
+   "menu": [
+    "My plant",
+    "Parts",
+    "Reports"
+   ],
+   "menu_on": 0,
+   "asset": {
+    "name": "Oven 2",
+    "type": "DVO-160 drying oven",
+    "status": "Running"
+   },
+   "result_head": "Thursday’s leak on oven 2",
+   "results": {
+    "win": "Right first time, with the fix. Alarm at 7:00, running by 8:30.",
+    "own": "The technician did what the changed fix says. Nobody knows yet if it worked.",
+    "other": "The check from the fix was chosen. The record says the door seal was changed.",
+    "late": "The bolts were tightened and the leak test passed. The check from the fix was not chosen first.",
+    "seal": "The door seal was changed, as on the last two leaks.",
+    "help": "The seal was fine and the cause wasn’t found. They asked for help.",
+    "typed": "They wrote their own answer: “{answer}”",
+    "none": "Nobody recorded what was done."
+   },
+   "results_ai": {
+    "own": "The technician did what the fix says: “{check}”. Nobody knows yet if it worked."
+   },
+   "q_ai": "Check this first, every time? “{check}”",
+   "ai_money": "No money shown. There is no estimate for these words yet.",
+   "why": {
+    "nocard": "No fix was saved on Monday, so there was only the manual.",
+    "noshare": "The fix was not shared, so there was only the manual.",
+    "unused": "The fix was there. The technician chose the manual’s check."
+   },
+   "q": "Check this first after every new seal? “Check the door bolts after heat-up, before replacing the seal.”",
+   "q_edited": "Check this first after every new seal? “{check}”",
+   "nothing_help": "The cause isn’t known yet, so there is nothing to decide here.",
+   "nothing_typed": "The answer is in their own words, so there is nothing to decide here.",
+   "nothing": "There is no shared fix, so there is nothing to decide here.",
+   "money": "Worth about {fig_289} a year.",
+   "money_note": "Planning estimate.",
+   "money_edited": "No money shown. The estimate is for the first words.",
+   "leaks_head": "Leaks on this oven",
+   "leaks_cols": [
+    "When",
+    "What was done",
+    "Result"
+   ],
+   "leaks_win": [
+    "Thursday",
+    "Door bolts checked after heat-up, with the fix",
+    "Running by 8:30"
+   ],
+   "leaks": [
+    [
+     "Before that",
+     "Door seal changed",
+     "Leaked again"
+    ],
+    [
+     "Six weeks earlier",
+     "Door seal changed",
+     "Leaked again"
+    ]
+   ],
+   "yes": "Yes, every time",
+   "chose": {
+    "yes": "Yes, every time. Chosen by the plant manager.",
+    "no": "Not now. Chosen by the plant manager."
+   },
+   "asks": [
+    {
+     "id": "money",
+     "card": true,
+     "money": true,
+     "q": "Where does the money come from?",
+     "a": "In this plant’s records, two leaks got the wrong fix first. Getting it right first time could save about {fig_288} to {fig_252a} hours of stopped oven a year, at {fig_38} an hour. Low end: the check works 4 times in 10. High end: every time. It is already counted in the total savings."
+    },
+    {
+     "id": "who",
+     "q": "Who decides?",
+     "a": "You do, for your plant. At the oven, the technician decides."
+    },
+    {
+     "id": "wrong",
+     "card": true,
+     "q": "What if it is wrong?",
+     "a": "If the leak comes back, the fix says so. The check takes about 10 minutes. You can undo your choice.",
+     "ai": "If the problem comes back, the fix says so. You can undo your choice."
+    }
+   ],
+   "ask_button": "Ask a question",
+   "edited_money_answer": "The estimate was for the first words of the fix. They have changed, so there is no estimate.",
+   "parts_head": "Parts",
+   "filter": "Pump filter",
+   "filter_says": "Ordered. Ready at the stores.",
+   "filter_undone": "Order taken back."
+  },
+  "8": {
+   "name": "Close",
+   "device": "board",
+   "kind": "title",
+   "moves": "timer",
+   "top": "{company}",
+   "small": "Germany · Poland",
+   "ends_demo": {
+    "win": [
+     "The seal was never the problem. The bolts were.",
+     "What one person learned on Monday is now used in two plants."
+    ],
+    "unused": [
+     "The fix was there. It wasn’t used this time.",
+     "What one person learned on Monday is still there for the next leak."
+    ]
+   },
+   "notes_demo": {
+    "win": "The fix prepared for this demo was used at the second plant.",
+    "unused": "The fix prepared for this demo is still there for the next leak."
+   },
+   "ends_ai": {
+    "own": [
+     "The fix reached a second plant.",
+     "They did what it says: “{check}”.",
+     "Nobody knows yet if it worked."
+    ]
+   },
+   "ends": {
+    "win": [
+     "The seal was never the problem. The bolts were.",
+     "What one person learned on Monday is now used in two plants."
+    ],
+    "own": [
+     "The fix reached a second plant.",
+     "Its words were changed, so nobody knows yet if it worked."
+    ],
+    "other": [
+     "The check from the fix was chosen.",
+     "The record says the door seal was changed."
+    ],
+    "help": [
+     "The cause wasn’t found.",
+     "The seal was fine. They asked for help."
+    ],
+    "typed": [
+     "They wrote their own answer.",
+     "“{answer}”"
+    ],
+    "late": [
+     "The bolts were the problem.",
+     "The check from the fix was there to use first."
+    ],
+    "unused": [
+     "The fix was there. It wasn’t used this time.",
+     "What one person learned on Monday is still there for the next leak."
+    ],
+    "noshare": [
+     "The fix stayed in one plant.",
+     "The fix was not shared, so the second plant had only the manual."
+    ],
+    "nocard": [
+     "The fix stayed with one person.",
+     "No fix was saved, so the second plant had only the manual."
+    ]
+   }
+  }
+ },
+ "figures": [
+  {
+   "id": "fig_38",
+   "value": "€14,000"
+  },
+  {
+   "id": "fig_252a",
+   "value": "3.8"
+  },
+  {
+   "id": "fig_288",
+   "value": "1.5"
+  },
+  {
+   "id": "fig_289",
+   "value": "€21,000 to €53,000"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "model": "claude-sonnet-5-5",
+  "seconds": 5,
+  "thinking_off": "between_tools",
+  "max_output_tokens": 80,
+  "card_seconds": 8,
+  "card_max_output_tokens": 260,
+  "cap_gbp": 8,
+  "day_calls": 150,
+  "visitor_calls": 30,
+  "max_connections": 32,
+  "assumptions": {
+    "note": "ASSUMPTIONS, not published prices. Deliberately set high so the running cost is more likely over than under. Not checked against the bill. The real backstop is the monthly limit on the Anthropic workspace.",
+    "usd_per_million_input_tokens": 10,
+    "usd_per_million_output_tokens": 50,
+    "gbp_per_usd": 1.0
+  }
+}
