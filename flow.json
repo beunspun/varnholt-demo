@@ -952,15 +952,15 @@
    "not_yet": "Not yet",
    "ends": {
     "yes": [
-     "The technician said yes.",
+     "You said yes.",
      "From now on it files repair records itself, then tells you. You can undo any of them."
     ],
     "not_yet": [
-     "The technician said not yet.",
+     "You said not yet.",
      "It still asks each time before it files a record."
     ],
     "back": [
-     "The technician took it back.",
+     "You took it back.",
      "It asks each time again before it files a record."
     ]
    },
